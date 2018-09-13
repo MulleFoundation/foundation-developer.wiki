@@ -30,7 +30,7 @@ mulle-sourcetree -e buildorder --output-marks > buildorder
 
 > You could now delete `.mulle-sourcetree`, if it bothers you.
 
-Give this file to **mulle-craft**. I will now build all the projects. The headers and libraries wille be installed in **DEPENDENCY_DIR** in a unix like directory structure (`lib`, `include`, `share` etc.)
+Give this file to **mulle-craft**. I will now build all the projects. The headers and libraries will be installed in **DEPENDENCY_DIR** in a unix like directory structure (`lib`, `include`, `share` etc.)
 
 ```
 BUILD_DIR="${PWD}/build" DEPENDENCY_DIR="${PWD}/dependency" mulle-craft -e buildorder -f buildorder 
