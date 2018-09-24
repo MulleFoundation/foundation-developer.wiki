@@ -1,1 +1,2 @@
-* [Build the Foundation without a mulle sde project](//github.com/MulleFoundation/foundation-developer/wiki/Build-the-Foundation-without-a-mulle-sde-project)
+* [Build the Foundation without a mulle sde project](Build-the-Foundation-without-a-mulle-sde-project)
+* See the [Foundation WIKI](//github.com/MulleFoundation/MulleFoundation/wiki/) for information on hacking the Foundation itself
