@@ -9,5 +9,6 @@ Read [mulle-objc: present and absent language feature](https://www.mulle-kyberne
 4. Search for `static` object assignments. Make these root objects with `-_becomeRootObject`.
 5. Replace `@synchronized()` blocks with enclosing `NSLock` methods.
 6. Remove "generic types" with `id`.
+7. Inspect `+load` methods and add `+dependencies` as required to access needed classes/libraries.
 
 TO BE CONTINUED
